@@ -49,7 +49,7 @@
     "mocha": "^8.3.1",
     "mocha-lcov-reporter": "^1.3.0",
     "nyc": "^15.1.0",
-    "uuid": "^8.3.2",
+    "uuid": "^14.0.0",
     "veres-one-context": "^12.0.0",
     "webpack": "^5.24.3"
   },
